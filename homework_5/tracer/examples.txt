@@ -1,0 +1,42 @@
+1. Дерево вызовов fibonacci(4):
+-> fibonacci(4)
+  -> fibonacci(3)
+    -> fibonacci(2)
+      -> fibonacci(1)
+      <- fibonacci(1) = 1
+      -> fibonacci(0)
+      <- fibonacci(0) = 0
+    <- fibonacci(2) = 1
+    -> fibonacci(1)
+    <- fibonacci(1) = 1
+  <- fibonacci(3) = 2
+  -> fibonacci(2)
+    -> fibonacci(1)
+    <- fibonacci(1) = 1
+    -> fibonacci(0)
+    <- fibonacci(0) = 0
+  <- fibonacci(2) = 1
+<- fibonacci(4) = 3
+Результат: 3
+
+2. Линейная рекурсия factorial(4):
+-> factorial(4)
+  -> factorial(3)
+    -> factorial(2)
+      -> factorial(1)
+        -> factorial(0)
+        <- factorial(0) = 1
+      <- factorial(1) = 1
+    <- factorial(2) = 2
+  <- factorial(3) = 6
+<- factorial(4) = 24
+Результат: 24
+
+3. Исключение и восстановление глубины:
+-> factorial(-1)
+!! factorial(-1) raised ValueError: n must be non-negative
+Исключение перехвачено вызывающим кодом.
+-> factorial(1)
+  -> factorial(0)
+  <- factorial(0) = 1
+<- factorial(1) = 1
