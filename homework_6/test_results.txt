@@ -1,0 +1,29 @@
+Python: CPython 3.12.0
+Command: python -m unittest discover -s tests -v
+
+test_partition_invariants_and_outside_range (test_solutions.PartitionTests.test_partition_invariants_and_outside_range) ... ok
+test_boundaries_duplicates_and_negatives (test_solutions.QuickselectTests.test_boundaries_duplicates_and_negatives) ... ok
+test_default_random_pivot (test_solutions.QuickselectTests.test_default_random_pivot) ... ok
+test_examples_from_problem (test_solutions.QuickselectTests.test_examples_from_problem) ... ok
+test_exhaustive_small_arrays_all_k (test_solutions.QuickselectTests.test_exhaustive_small_arrays_all_k) ... ok
+test_input_unchanged (test_solutions.QuickselectTests.test_input_unchanged) ... ok
+test_invalid_k (test_solutions.QuickselectTests.test_invalid_k) ... ok
+test_iterable_input (test_solutions.QuickselectTests.test_iterable_input) ... ok
+test_random_arrays_all_k_and_different_pivots (test_solutions.QuickselectTests.test_random_arrays_all_k_and_different_pivots) ... ok
+test_sorted_and_reversed_arrays (test_solutions.QuickselectTests.test_sorted_and_reversed_arrays) ... ok
+test_exhaustive_small_arrays (test_solutions.SortingTests.test_exhaustive_small_arrays) ... ok
+test_iterable_input (test_solutions.SortingTests.test_iterable_input) ... ok
+test_large_equal_input (test_solutions.SortingTests.test_large_equal_input) ... ok
+test_long_sorted_input_without_recursion_error (test_solutions.SortingTests.test_long_sorted_input_without_recursion_error) ... ok
+test_merge_sort_stability (test_solutions.SortingTests.test_merge_sort_stability) ... ok
+test_random_arrays_and_uneven_lengths (test_solutions.SortingTests.test_random_arrays_and_uneven_lengths) ... ok
+test_typical_and_boundary_cases (test_solutions.SortingTests.test_typical_and_boundary_cases) ... ok
+test_each_call_replaces_previous_measurement (test_solutions.TimingTests.test_each_call_replaces_previous_measurement) ... ok
+test_exception_preserved_and_timed (test_solutions.TimingTests.test_exception_preserved_and_timed) ... ok
+test_value_arguments_and_metadata_preserved (test_solutions.TimingTests.test_value_arguments_and_metadata_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.352s
+
+OK
+

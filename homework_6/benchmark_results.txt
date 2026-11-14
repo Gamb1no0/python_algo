@@ -1,0 +1,14 @@
+Recursive sorting benchmark
+Python: 3.12.0 (CPython)
+Platform: Windows AMD64
+Seed: 42; warmup: 1 per algorithm/case; repeats: 7
+Times are medians in milliseconds, including the input copy.
+Input generation, expected-result sorting and validation are outside timing.
+Call order alternates to reduce order bias. Q/M = quick / merge.
+
+case                     n     merge ms     quick ms       Q/M
+sorted_1000           1000        1.170       39.929     34.11
+sorted_2000           2000        2.573      163.732     63.64
+sorted_4000           4000        5.540      673.636    121.59
+equal_20000          20000       31.785        1.103      0.03
+random_20000         20000       36.657       32.778      0.89
